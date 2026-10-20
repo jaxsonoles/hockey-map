@@ -1,0 +1,662 @@
+[
+ {
+  "id": 1000,
+  "name": "Toronto Maple Leafs",
+  "city": "Toronto",
+  "country": "Canada",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1008
+ },
+ {
+  "id": 1001,
+  "name": "Edmonton Oilers",
+  "city": "Edmonton",
+  "country": "Canada",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1009
+ },
+ {
+  "id": 1002,
+  "name": "Montréal Canadiens",
+  "city": "Montréal",
+  "country": "Canada",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1010
+ },
+ {
+  "id": 1003,
+  "name": "Boston Bruins",
+  "city": "Boston",
+  "country": "USA",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1011
+ },
+ {
+  "id": 1004,
+  "name": "Chicago Blackhawks",
+  "city": "Chicago",
+  "country": "USA",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1012
+ },
+ {
+  "id": 1005,
+  "name": "Colorado Avalanche",
+  "city": "Denver",
+  "country": "USA",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1013
+ },
+ {
+  "id": 1006,
+  "name": "Tampa Bay Lightning",
+  "city": "Tampa",
+  "country": "USA",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1014
+ },
+ {
+  "id": 1007,
+  "name": "Vancouver Canucks",
+  "city": "Vancouver",
+  "country": "Canada",
+  "league": {
+   "slug": "nhl",
+   "name": "NHL"
+  },
+  "affiliateTeamId": 1015
+ },
+ {
+  "id": 1008,
+  "name": "Toronto Marlies",
+  "city": "Toronto",
+  "country": "Canada",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1000
+ },
+ {
+  "id": 1009,
+  "name": "Bakersfield Condors",
+  "city": "Bakersfield",
+  "country": "USA",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1001
+ },
+ {
+  "id": 1010,
+  "name": "Laval Rocket",
+  "city": "Laval",
+  "country": "Canada",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1002
+ },
+ {
+  "id": 1011,
+  "name": "Providence Bruins",
+  "city": "Providence",
+  "country": "USA",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1003
+ },
+ {
+  "id": 1012,
+  "name": "Rockford IceHogs",
+  "city": "Rockford",
+  "country": "USA",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1004
+ },
+ {
+  "id": 1013,
+  "name": "Colorado Eagles",
+  "city": "Loveland",
+  "country": "USA",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1005
+ },
+ {
+  "id": 1014,
+  "name": "Syracuse Crunch",
+  "city": "Syracuse",
+  "country": "USA",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1006
+ },
+ {
+  "id": 1015,
+  "name": "Abbotsford Canucks",
+  "city": "Abbotsford",
+  "country": "Canada",
+  "league": {
+   "slug": "ahl",
+   "name": "AHL"
+  },
+  "affiliateTeamId": 1007
+ },
+ {
+  "id": 1016,
+  "name": "Newfoundland Growlers",
+  "city": "St. John's",
+  "country": "Canada",
+  "league": {
+   "slug": "echl",
+   "name": "ECHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1017,
+  "name": "Fort Wayne Komets",
+  "city": "Fort Wayne",
+  "country": "USA",
+  "league": {
+   "slug": "echl",
+   "name": "ECHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1018,
+  "name": "Idaho Steelheads",
+  "city": "Boise",
+  "country": "USA",
+  "league": {
+   "slug": "echl",
+   "name": "ECHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1019,
+  "name": "SKA St. Petersburg",
+  "city": "St. Petersburg",
+  "country": "Russia",
+  "league": {
+   "slug": "khl",
+   "name": "KHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1020,
+  "name": "CSKA Moscow",
+  "city": "Moscow",
+  "country": "Russia",
+  "league": {
+   "slug": "khl",
+   "name": "KHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1021,
+  "name": "Ak Bars Kazan",
+  "city": "Kazan",
+  "country": "Russia",
+  "league": {
+   "slug": "khl",
+   "name": "KHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1022,
+  "name": "Frölunda HC",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "league": {
+   "slug": "shl",
+   "name": "SHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1023,
+  "name": "Skellefteå AIK",
+  "city": "Skellefteå",
+  "country": "Sweden",
+  "league": {
+   "slug": "shl",
+   "name": "SHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1024,
+  "name": "Djurgårdens IF",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "league": {
+   "slug": "shl",
+   "name": "SHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1025,
+  "name": "Färjestad BK",
+  "city": "Karlstad",
+  "country": "Sweden",
+  "league": {
+   "slug": "shl",
+   "name": "SHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1026,
+  "name": "Tappara",
+  "city": "Tampere",
+  "country": "Finland",
+  "league": {
+   "slug": "liiga",
+   "name": "Liiga"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1027,
+  "name": "HIFK",
+  "city": "Helsinki",
+  "country": "Finland",
+  "league": {
+   "slug": "liiga",
+   "name": "Liiga"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1028,
+  "name": "Kärpät",
+  "city": "Oulu",
+  "country": "Finland",
+  "league": {
+   "slug": "liiga",
+   "name": "Liiga"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1029,
+  "name": "Boston University",
+  "city": "Boston",
+  "country": "USA",
+  "league": {
+   "slug": "ncaa",
+   "name": "NCAA"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1030,
+  "name": "University of Michigan",
+  "city": "Ann Arbor",
+  "country": "USA",
+  "league": {
+   "slug": "ncaa",
+   "name": "NCAA"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1031,
+  "name": "University of Denver",
+  "city": "Denver",
+  "country": "USA",
+  "league": {
+   "slug": "ncaa",
+   "name": "NCAA"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1032,
+  "name": "University of Minnesota",
+  "city": "Minneapolis",
+  "country": "USA",
+  "league": {
+   "slug": "ncaa",
+   "name": "NCAA"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1033,
+  "name": "Boston College",
+  "city": "Chestnut Hill",
+  "country": "USA",
+  "league": {
+   "slug": "ncaa",
+   "name": "NCAA"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1034,
+  "name": "University of North Dakota",
+  "city": "Grand Forks",
+  "country": "USA",
+  "league": {
+   "slug": "ncaa",
+   "name": "NCAA"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1035,
+  "name": "London Knights",
+  "city": "London",
+  "country": "Canada",
+  "league": {
+   "slug": "ohl",
+   "name": "OHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1036,
+  "name": "Ottawa 67's",
+  "city": "Ottawa",
+  "country": "Canada",
+  "league": {
+   "slug": "ohl",
+   "name": "OHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1037,
+  "name": "Kitchener Rangers",
+  "city": "Kitchener",
+  "country": "Canada",
+  "league": {
+   "slug": "ohl",
+   "name": "OHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1038,
+  "name": "Saginaw Spirit",
+  "city": "Saginaw",
+  "country": "USA",
+  "league": {
+   "slug": "ohl",
+   "name": "OHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1039,
+  "name": "Oshawa Generals",
+  "city": "Oshawa",
+  "country": "Canada",
+  "league": {
+   "slug": "ohl",
+   "name": "OHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1040,
+  "name": "Everett Silvertips",
+  "city": "Everett",
+  "country": "USA",
+  "league": {
+   "slug": "whl",
+   "name": "WHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1041,
+  "name": "Portland Winterhawks",
+  "city": "Portland",
+  "country": "USA",
+  "league": {
+   "slug": "whl",
+   "name": "WHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1042,
+  "name": "Medicine Hat Tigers",
+  "city": "Medicine Hat",
+  "country": "Canada",
+  "league": {
+   "slug": "whl",
+   "name": "WHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1043,
+  "name": "Moose Jaw Warriors",
+  "city": "Moose Jaw",
+  "country": "Canada",
+  "league": {
+   "slug": "whl",
+   "name": "WHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1044,
+  "name": "Kelowna Rockets",
+  "city": "Kelowna",
+  "country": "Canada",
+  "league": {
+   "slug": "whl",
+   "name": "WHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1045,
+  "name": "Rimouski Océanic",
+  "city": "Rimouski",
+  "country": "Canada",
+  "league": {
+   "slug": "qmjhl",
+   "name": "QMJHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1046,
+  "name": "Halifax Mooseheads",
+  "city": "Halifax",
+  "country": "Canada",
+  "league": {
+   "slug": "qmjhl",
+   "name": "QMJHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1047,
+  "name": "Drummondville Voltigeurs",
+  "city": "Drummondville",
+  "country": "Canada",
+  "league": {
+   "slug": "qmjhl",
+   "name": "QMJHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1048,
+  "name": "Moncton Wildcats",
+  "city": "Moncton",
+  "country": "Canada",
+  "league": {
+   "slug": "qmjhl",
+   "name": "QMJHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1049,
+  "name": "Chicago Steel",
+  "city": "Geneva",
+  "country": "USA",
+  "league": {
+   "slug": "ushl",
+   "name": "USHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1050,
+  "name": "Sioux Falls Stampede",
+  "city": "Sioux Falls",
+  "country": "USA",
+  "league": {
+   "slug": "ushl",
+   "name": "USHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1051,
+  "name": "Tri-City Storm",
+  "city": "Kearney",
+  "country": "USA",
+  "league": {
+   "slug": "ushl",
+   "name": "USHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1052,
+  "name": "Youngstown Phantoms",
+  "city": "Boardman",
+  "country": "USA",
+  "league": {
+   "slug": "ushl",
+   "name": "USHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1053,
+  "name": "Frölunda HC J20",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "league": {
+   "slug": "j20-nationell",
+   "name": "J20 Nationell"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1054,
+  "name": "Skellefteå AIK J20",
+  "city": "Skellefteå",
+  "country": "Sweden",
+  "league": {
+   "slug": "j20-nationell",
+   "name": "J20 Nationell"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1055,
+  "name": "Djurgårdens IF J20",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "league": {
+   "slug": "j20-nationell",
+   "name": "J20 Nationell"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1056,
+  "name": "Tappara U20",
+  "city": "Tampere",
+  "country": "Finland",
+  "league": {
+   "slug": "u20-sm-sarja",
+   "name": "U20 SM-sarja"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1057,
+  "name": "HIFK U20",
+  "city": "Helsinki",
+  "country": "Finland",
+  "league": {
+   "slug": "u20-sm-sarja",
+   "name": "U20 SM-sarja"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1058,
+  "name": "SKA-1946",
+  "city": "St. Petersburg",
+  "country": "Russia",
+  "league": {
+   "slug": "mhl",
+   "name": "MHL"
+  },
+  "affiliateTeamId": null
+ },
+ {
+  "id": 1059,
+  "name": "Krasnaya Armiya",
+  "city": "Moscow",
+  "country": "Russia",
+  "league": {
+   "slug": "mhl",
+   "name": "MHL"
+  },
+  "affiliateTeamId": null
+ }
+]

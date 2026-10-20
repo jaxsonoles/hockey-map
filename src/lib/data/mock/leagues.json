@@ -1,0 +1,86 @@
+[
+ {
+  "slug": "nhl",
+  "name": "NHL",
+  "country": "USA/Canada",
+  "level": "pro"
+ },
+ {
+  "slug": "ahl",
+  "name": "AHL",
+  "country": "USA/Canada",
+  "level": "minor-pro"
+ },
+ {
+  "slug": "echl",
+  "name": "ECHL",
+  "country": "USA",
+  "level": "minor-pro"
+ },
+ {
+  "slug": "khl",
+  "name": "KHL",
+  "country": "Russia",
+  "level": "pro"
+ },
+ {
+  "slug": "shl",
+  "name": "SHL",
+  "country": "Sweden",
+  "level": "pro"
+ },
+ {
+  "slug": "liiga",
+  "name": "Liiga",
+  "country": "Finland",
+  "level": "pro"
+ },
+ {
+  "slug": "ncaa",
+  "name": "NCAA",
+  "country": "USA",
+  "level": "college"
+ },
+ {
+  "slug": "ohl",
+  "name": "OHL",
+  "country": "Canada",
+  "level": "junior"
+ },
+ {
+  "slug": "whl",
+  "name": "WHL",
+  "country": "Canada",
+  "level": "junior"
+ },
+ {
+  "slug": "qmjhl",
+  "name": "QMJHL",
+  "country": "Canada",
+  "level": "junior"
+ },
+ {
+  "slug": "ushl",
+  "name": "USHL",
+  "country": "USA",
+  "level": "junior"
+ },
+ {
+  "slug": "j20-nationell",
+  "name": "J20 Nationell",
+  "country": "Sweden",
+  "level": "junior"
+ },
+ {
+  "slug": "u20-sm-sarja",
+  "name": "U20 SM-sarja",
+  "country": "Finland",
+  "level": "junior"
+ },
+ {
+  "slug": "mhl",
+  "name": "MHL",
+  "country": "Russia",
+  "level": "junior"
+ }
+]

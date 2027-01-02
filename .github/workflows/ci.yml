@@ -29,6 +29,7 @@ jobs:
           cache-dependency-path: package-lock.json
       - run: npm ci
       - run: npm run lint
-      - run: npm run typecheck
       - run: npm test
+      # The build also writes the route types that the typecheck reads.
       - run: npm run build
+      - run: npm run typecheck
